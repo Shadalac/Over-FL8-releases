@@ -1,0 +1,15 @@
+{
+ "format": 1,
+ "plugins": [
+  {
+   "id": "overfont",
+   "name": "OverFont",
+   "version": "1.0.0",
+   "author": "OverToon",
+   "description": "Make your own font. Write or draw every letter on a template (right here, or on paper and import a photo), tune the weight, spacing and kerning, then use it in OverToon right away or download it as a .ttf. Also available on its own as OverFont.html.",
+   "file": "overfont.js",
+   "sha256": "b96f42c450322d0952597bf09529d1e737db411c12181d35d4c5ce62d1a424b5",
+   "bytes": 539101
+  }
+ ]
+}
